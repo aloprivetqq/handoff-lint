@@ -1,0 +1,8 @@
+{"id":"blue-dispatch","task":"sample","rev":1,"kind":"dispatch","from":"planner","to":"worker"}
+{"id":"blue-accept","task":"sample","rev":1,"kind":"accept","from":"worker","to":"planner","ref":"blue-dispatch"}
+{"id":"blue-result","task":"sample","rev":1,"kind":"result","from":"worker","to":"planner","ref":"blue-accept"}
+{"id":"blue-ack","task":"sample","rev":1,"kind":"ack","from":"planner","to":"worker","ref":"blue-result"}
+{"id":"gold-dispatch","task":"sample","rev":2,"kind":"dispatch","from":"planner","to":"worker"}
+{"id":"gold-accept","task":"sample","rev":2,"kind":"accept","from":"worker","to":"planner","ref":"gold-dispatch"}
+{"id":"gold-result","task":"sample","rev":2,"kind":"result","from":"worker","to":"planner","ref":"gold-accept"}
+{"id":"gold-ack","task":"sample","rev":2,"kind":"ack","from":"planner","to":"worker","ref":"blue-result"}
