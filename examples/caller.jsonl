@@ -1,0 +1,2 @@
+{"id":"blue-dispatch","task":"sample","rev":1,"kind":"dispatch","from":"planner","to":"worker"}
+{"id":"blue-ack","task":"sample","rev":1,"kind":"ack","from":"planner","to":"worker","ref":"blue-result"}
